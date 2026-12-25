@@ -72,10 +72,3 @@ amazon-india-sales-analysis/
 
 ---
 
-## How to Use
-1. Clone this repository:
-   ```bash
-   git clone https://github.com/<your-username>/amazon-india-sales-analysis.git
-   ```
-2. Open `analysis/Amazon_India_Sales_Internship_Analysis.xlsx` in Microsoft Excel (2016 or later) or LibreOffice Calc.
-3. Navigate through the tabs starting with `Executive_Dashboard`.
